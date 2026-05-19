@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+      <input type="text" id="yazi">
+
+         <button onclick="goster()">
+              Göstər
+        </button>
+
+       <p id="netice"></p>
+        <script>
+            function goster() {
+            let soz = document.getElementById("yazi").value;
+            document.getElementById("netice").innerText = soz;
+            }
+
+</script>
+    
+</body>
+</html>

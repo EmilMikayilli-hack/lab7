@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <input type="number" id="1">
+    <input type="number" id="2">
+    <button onclick="topla()">+</button>
+    <button onclick="cixma()">-</button>
+    <p id="netice"></p>
+    <script>
+        function topla(){
+            let a=Number(document.getElementById("1").value);
+            let b=Number(document.getElementById("2").value);
+            let cavab=a+b;
+            document.getElementById("netice").innerText=cavab;
+        }
+        function cixma(){
+            let a=Number(document.getElementById("1").value);
+            let b=Number(document.getElementById("2").value);
+            let cavab=a-b;
+            document.getElementById("netice").innerText=cavab;
+        }
+
+    </script>
+</body>
+</html>
